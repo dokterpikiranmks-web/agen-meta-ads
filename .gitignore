@@ -1,0 +1,15 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
